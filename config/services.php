@@ -35,4 +35,7 @@ return [
         ],
     ],
 
+    'kit_api' => [
+        'key' => env('KIT_API_KEY', 'supersecretkey123'),
+    ],
 ];
